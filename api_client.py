@@ -7,7 +7,7 @@ from decimal import Decimal
 
 class TradingDeskAPI:
 
-    def __init__(self, base_url, email, password, token):
+    def __init__(self, base_url, email, password, token=None):
         self.base_url = base_url
         self.email = email
         self.password = password
@@ -19,9 +19,12 @@ class TradingDeskAPI:
             "Content-Type": "application/json"
         })
 
+        if self.token == None:
+            self.login()
+
         # If a token was provided when creating the class,
         # immediately authenticate the session with it.
-        if self.token:
+        else:
             self.session.headers.update({
                 "Authorization": f"Bearer {self.token}"
             })
