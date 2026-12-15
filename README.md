@@ -15,7 +15,7 @@ Live since:             2026-08-14
 Strategy trades:        4
 Executed orders:        8
 Fills:                  8
-Net P&L:                +1.06%
+Net P&L:                +1.65%
 Max Drawdown:           -2.07%
 ```
 
